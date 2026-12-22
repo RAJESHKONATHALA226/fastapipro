@@ -1,0 +1,54 @@
+
+=== Logistic Regression: accuracy 83.38% ===
+              precision    recall  f1-score   support
+
+  legitimate       0.83      0.84      0.84      1143
+    phishing       0.84      0.83      0.83      1143
+
+    accuracy                           0.83      2286
+   macro avg       0.83      0.83      0.83      2286
+weighted avg       0.83      0.83      0.83      2286
+
+[[963 180]
+ [200 943]]
+
+=== Random Forest: accuracy 90.20% ===
+              precision    recall  f1-score   support
+
+  legitimate       0.90      0.90      0.90      1143
+    phishing       0.90      0.90      0.90      1143
+
+    accuracy                           0.90      2286
+   macro avg       0.90      0.90      0.90      2286
+weighted avg       0.90      0.90      0.90      2286
+
+[[1029  114]
+ [ 110 1033]]
+
+=== XGBoost: accuracy 90.07% ===
+              precision    recall  f1-score   support
+
+  legitimate       0.90      0.90      0.90      1143
+    phishing       0.90      0.90      0.90      1143
+
+    accuracy                           0.90      2286
+   macro avg       0.90      0.90      0.90      2286
+weighted avg       0.90      0.90      0.90      2286
+
+[[1029  114]
+ [ 113 1030]]
+
+Top features:
+ nb_www               0.215516
+phish_hints          0.144900
+ratio_digits_host    0.048566
+longest_word_path    0.046771
+nb_qm                0.041573
+port                 0.038771
+nb_underscore        0.036526
+nb_subdomains        0.036504
+nb_hyphens           0.035422
+prefix_suffix        0.034934
+dtype: float32
+
+Saved scaler + 3 models
